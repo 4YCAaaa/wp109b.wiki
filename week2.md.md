@@ -1,6 +1,7 @@
 # 網頁設計第二週練習筆記
 ## HTML Styles & Forms 
-"""
+```
+<!-- These paragraphs is a simple questionnaire -->
 <!DOCTYPE html>
 <html>
 <body>
@@ -41,8 +42,8 @@
   
   </form> 
 
-  <p>If you click the "Submit" button, the form-data will be sent to a page called   "/action_page.php".</p>
 
 </body>
 </html>
-"""
+```
+[參考閱讀筆記:](https://www.w3schools.com/html/default.asp)
