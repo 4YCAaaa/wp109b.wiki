@@ -60,6 +60,7 @@ p.hidden {border-style:hidden;}
 </body>
 </html>
 ```
+---
 [參考閱讀筆記: w3schools.com](https://www.w3schools.com/css/default.asp)
 <br>
 [顏色資料來源: wikipedia.org](https://en.wikipedia.org/wiki/Traditional_colors_of_Japan)
