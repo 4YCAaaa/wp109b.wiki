@@ -51,6 +51,7 @@
 2.密碼輸入欄位:type="password"  
 3.送出資料按鈕:type="submit"  
 
+---
 [MTML閱讀: w3schools.com](https://www.w3schools.com/html/default.asp)
 
 [網頁程式設計的16堂課](https://www.books.com.tw/products/0010711583?gclid=CjwKCAiA4rGCBhAQEiwAelVtiz2f6GdrNlTPKHHPUdN0srMgnwZImkMBiAFUyKth5RPHuYOcKZSE8xoCWboQAvD_BwE)
