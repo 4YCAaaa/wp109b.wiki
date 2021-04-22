@@ -11,7 +11,7 @@
 * 第四週
   * [Week4_Exercise](week4.md)
 * 第五週
-  * [Week5-1_Exercise](week5.md)
+  * [Week5_Exercise](week5.md)
 * 第六週
-  * [Week6-1_Exercise](week6.md)
+  * [Week6_Exercise](week6.md)
 * 第七週
