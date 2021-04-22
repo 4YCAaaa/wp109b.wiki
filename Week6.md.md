@@ -1,4 +1,5 @@
-
+# 網頁設計第六週練習筆記
+## JavaScript Variables
 ```
 <!DOCTYPE html>
 <html>
