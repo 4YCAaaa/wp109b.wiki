@@ -4,7 +4,7 @@
 * [Markdown](Markdown.md)
 * [HTML關鍵字](HTML.md)
 * 第一週
-  * [Week1_Exercise](week1.md)-HTML Elements
+  * HTML Elements-[Week1_Exercise](week1.md)
 * 第二週
   * [Week2_Exercise](week2.md)-HTML Styles & Forms
 * [CSS關鍵字](CSS.md)
