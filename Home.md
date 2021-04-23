@@ -5,10 +5,10 @@
 * [HTML關鍵字](HTML.md)
 * 第一週-HTML Elements
   * [Week1_Exercise](week1.md)
-* 第二週HTML Styles & Forms
+* 第二週-HTML Styles & Forms
   * [Week2_Exercise](week2.md)
 * [CSS關鍵字](CSS.md)
-* 第三週
+* 第三週-CSS background-color & Border Style & icon
   * [Week3_Exercise](week3.md)
 * 第四週
   * [Week4_Exercise](week4.md)
