@@ -10,7 +10,7 @@
   * [Week3_Exercise](week3.md)
 * 第四週
   * [Week4_Exercise](week4.md)
-* JavaScript(JS.md)
+* [JavaScript](JS.md)
 * 第五週
   * [Week5_Exercise](week5.md)
 * 第六週
