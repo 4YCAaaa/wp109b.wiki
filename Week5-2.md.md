@@ -1,4 +1,4 @@
-# 網頁設計第六週練習筆記
+# 網頁設計第五週練習筆記
 ## JavaScript Variables
 ```
 <!DOCTYPE html>
