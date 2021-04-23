@@ -20,5 +20,5 @@
 * 第六週
   * 印出指定數量的 * 號-[Week6-1_Exercise](week6-1.md)
   * 印出 a..b 之間的所有整數-[Week6-2_Exercise](week6-2.md)
-  * 印出 a..b 之間的質數-[Week5-3_Exercise](week6-3.md)
+  * 印出 a..b 之間的質數-[Week6-3_Exercise](week6-3.md)
 * 第七週
