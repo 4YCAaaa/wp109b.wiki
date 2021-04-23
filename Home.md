@@ -11,8 +11,8 @@
 * 第三週
   * CSS background-color & Border Style & icon-[Week3_Exercise](week3.md)
 * 第四週
-  * CSS Navigation Bars & Dropdowns-[Week4_Exercise](week4-1.md)
-  * CSS Transition Property & Transition + Transformation-[Week4_Exercise](week4-2.md)
+  * CSS Navigation Bars & Dropdowns-[Week4-1_Exercise](week4-1.md)
+  * CSS Transition Property & Transition + Transformation-[Week4-2_Exercise](week4-2.md)
 * [JavaScript](JS.md)
 * 第五週
   * [Week5_Exercise](week5.md)
