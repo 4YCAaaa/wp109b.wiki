@@ -18,37 +18,37 @@
 - 空白:&nbsp  
 
 - 圖片:\<img src = “圖檔位置” alt=”圖片描述”>
- --  height
- --  width  
+    - height
+    - width  
 
 - 音訊:\<audio src = “音訊位置”><\/audio>
- --  loop
- -- controls
- --  autoplay  
+    - loop
+    - controls
+    - autoplay  
 
 - 影片:\<vedio src = “影片位置”><\/vedio>  
 
 - 內嵌:
- --  \<embed src="媒體路徑" type="vedio/媒體種類" width="..." height="...">
- - \<iframe src="URL" width="..." height="...">  
+    - \<embed src="媒體路徑" type="vedio/媒體種類" width="..." height="...">
+    - \<iframe src="URL" width="..." height="...">  
 
 - 超連結:\<a href="URL">連結說明文字\</a>
- --  target:可設定開啟新視窗與否
- --  download  
+    - target:可設定開啟新視窗與否
+    - download  
 
 - 清單:
- --  無序:ul
- --  有序(可使用type指定編號樣式):ol  
+    - 無序:ul
+    - 有序(可使用type指定編號樣式):ol  
 
 - 表格:預設無框線
- --  儲存格:td/列:tr
- --  表格標題:caption
- --  標頭儲存格:th
- --  跨欄/列:colspan/rowspan  
+    - 儲存格:td/列:tr
+    - 表格標題:caption
+    - 標頭儲存格:th
+    - 跨欄/列:colspan/rowspan  
 
 - 表單:無法建立巢狀表單
- -- 建立表單:from
- -- 輸入欄位:\<input type="欄位種類" name="欄位名稱" value="預設值">  
+    - 建立表單:from
+    - 輸入欄位:\<input type="欄位種類" name="欄位名稱" value="預設值">  
 1.一般文字輸入欄位:type="text"  
 2.密碼輸入欄位:type="password"  
 3.送出資料按鈕:type="submit"  
