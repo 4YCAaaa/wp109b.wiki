@@ -1,51 +1,54 @@
 # HTML閱讀筆記
 
-<起始標籤> 標題 </結束標籤>  
+- 由元素所組成
+- 以元素賦予文字片段不同的意義，將文件組織成不同的邏輯區段，在網頁中嵌入圖片或影片等內容。
 
-標示文字段落:p  
+- <起始標籤> 標題 </結束標籤>  
 
-水平分隔線:hr  
+- 標示文字段落:p  
 
-換行:br  
+- 水平分隔線:hr  
 
-文字標題:h1->h6(大~小)  
+- 換行:br  
 
-註解:\<!--....-->  
+- 文字標題:h1->h6(大~小)  
 
-空白:&nbsp  
+- 註解:\<!--....-->  
 
-圖片:\<img src = “圖檔位置” alt=”圖片描述”>
- - height
- - width  
+- 空白:&nbsp  
 
-音訊:\<audio src = “音訊位置”><\/audio>
- - loop
- - controls
- - autoplay  
+- 圖片:\<img src = “圖檔位置” alt=”圖片描述”>
+ --  height
+ --  width  
 
-影片:\<vedio src = “影片位置”><\/vedio>  
+- 音訊:\<audio src = “音訊位置”><\/audio>
+ --  loop
+ -- controls
+ --  autoplay  
 
-內嵌:
- - \<embed src="媒體路徑" type="vedio/媒體種類" width="..." height="...">
+- 影片:\<vedio src = “影片位置”><\/vedio>  
+
+- 內嵌:
+ --  \<embed src="媒體路徑" type="vedio/媒體種類" width="..." height="...">
  - \<iframe src="URL" width="..." height="...">  
 
-超連結:\<a href="URL">連結說明文字\</a>
- - target:可設定開啟新視窗與否
- - download  
+- 超連結:\<a href="URL">連結說明文字\</a>
+ --  target:可設定開啟新視窗與否
+ --  download  
 
-清單:
- - 無序:ul
- - 有序(可使用type指定編號樣式):ol  
+- 清單:
+ --  無序:ul
+ --  有序(可使用type指定編號樣式):ol  
 
-表格:預設無框線
- - 儲存格:td/列:tr
- - 表格標題:caption
- - 標頭儲存格:th
- - 跨欄/列:colspan/rowspan  
+- 表格:預設無框線
+ --  儲存格:td/列:tr
+ --  表格標題:caption
+ --  標頭儲存格:th
+ --  跨欄/列:colspan/rowspan  
 
-表單:無法建立巢狀表單
- - 建立表單:from
- - 輸入欄位:\<input type="欄位種類" name="欄位名稱" value="預設值">  
+- 表單:無法建立巢狀表單
+ -- 建立表單:from
+ -- 輸入欄位:\<input type="欄位種類" name="欄位名稱" value="預設值">  
 1.一般文字輸入欄位:type="text"  
 2.密碼輸入欄位:type="password"  
 3.送出資料按鈕:type="submit"  
