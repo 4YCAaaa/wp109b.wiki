@@ -15,7 +15,10 @@
   * CSS Transition Property & Transition + Transformation-[Week4-2_Exercise](week4-2.md)
 * [JavaScript](JS.md)
 * 第五週
-  * [Week5_Exercise](week5.md)
+  * [Week5-1_Exercise](week5-1.md)
+  * [Week5-2_Exercise](week5-2.md)
+  * [Week5-3_Exercise](week5-3.md)
+  * [Week5-4_Exercise](week5-4.md)
 * 第六週
   * [Week6_Exercise](week6.md)
 * 第七週
