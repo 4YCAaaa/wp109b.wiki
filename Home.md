@@ -1,4 +1,5 @@
 # 109-2 網頁設計筆記
+* [Goals and Considerations](keep_in_mind.md)
 * [Something About Web](Webbb.md)
 * [Markdown](Markdown.md)
 * [HTML關鍵字](HTML.md)
