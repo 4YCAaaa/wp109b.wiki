@@ -6,13 +6,13 @@
 * 第一週
   * HTML Elements-[Week1_Exercise](week1.md)
 * 第二週
-  * [Week2_Exercise](week2.md)-HTML Styles & Forms
+  * HTML Styles & Forms-[Week2_Exercise](week2.md)
 * [CSS關鍵字](CSS.md)
 * 第三週
-  * [Week3_Exercise](week3.md)-CSS background-color & Border Style & icon
+  * CSS background-color & Border Style & icon-[Week3_Exercise](week3.md)
 * 第四週
-  * [Week4_Exercise](week4-1.md)-CSS Navigation Bars & Dropdowns
-  * [Week4_Exercise](week4-2.md)-CSS Transition Property & Transition + Transformation
+  * CSS Navigation Bars & Dropdowns-[Week4_Exercise](week4-1.md)
+  * CSS Transition Property & Transition + Transformation-[Week4_Exercise](week4-2.md)
 * [JavaScript](JS.md)
 * 第五週
   * [Week5_Exercise](week5.md)
