@@ -1,5 +1,5 @@
 # 109-2 網頁設計筆記
-* [Something about Web](Webbb.md)
+* [Something About Web](Webbb.md)
 * [Markdown](Markdown.md)
 * [HTML關鍵字](HTML.md)
 * 第一週
