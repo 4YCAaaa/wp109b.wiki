@@ -18,7 +18,7 @@
   * JavaScript Expressions-[Week5-1_Exercise](week5-1.md)
   * JavaScript Variables-[Week5-2_Exercise](week5-2.md)
 * 第六週
-  * [Week6-1_Exercise](week6-1.md)
-  * [Week6-2_Exercise](week6-2.md)
-  * [Week5-3_Exercise](week6-3.md)
+  * 印出指定數量的 * 號-[Week6-1_Exercise](week6-1.md)
+  * 印出 a..b 之間的所有整數-[Week6-2_Exercise](week6-2.md)
+  * 印出 a..b 之間的質數-[Week5-3_Exercise](week6-3.md)
 * 第七週
