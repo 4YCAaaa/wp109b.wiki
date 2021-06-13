@@ -28,5 +28,6 @@
 * 第十二週
 * 第十三週
 * 第十四週
+  * HTML & CSS的額外補充-[Week14_Exercise](Week14.md)
 * 第十五週
   * CSS＆Responsive web desinged-[Week15_Note](Week15.md)
