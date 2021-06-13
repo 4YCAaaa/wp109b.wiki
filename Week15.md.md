@@ -1,4 +1,6 @@
-# Responsive Web Design (RWD)
+# 網頁設計第十五週練習筆記
+
+## Responsive Web Design (RWD)
 
 * 只做一個版本的設計就能讓網頁適應不同大小的解析度自動調整排版
 * 在製作網頁時，要注意 :
@@ -6,7 +8,7 @@
   *  使用相對寬度值(ex:100%)
   *  減少網頁的水平滾動或需要縮小才可以查看整個網頁以增加良好的使用體驗
 
-# Grid-View
+## Grid-View
 
 * 頁面被分為多個列(網格)，使設計網頁變得容易
 * 12列的響應式網格視圖，可以更好的控製網頁個元素佈局
@@ -23,7 +25,7 @@
   *  max-width Property : 圖像在必要時縮小，但永遠不會放大到大於其原始尺寸
   *  Different Images for Different Devices : 可以使用 Media query 在不同設備上顯示不同的圖像
 
-# Grid
+## Grid
 
 * Grid Layout : 帶有行和列，可以無需使用浮動和定位，通常會搭配div來做使用
 * Grid Container : 由放置在列和行內的網格項組成
@@ -39,7 +41,7 @@
   *  The Order of the Items: 允許將項目放置於任何地方
 
 
-# [Sass](https://sass-lang.com/)
+## [Sass](https://sass-lang.com/)
 *  要經過編譯，才可以轉成CSS
 *  適合用在大型專案上，比較好對網站做維護或更動
 
