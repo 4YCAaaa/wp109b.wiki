@@ -16,9 +16,16 @@
 * 第五週
   * JavaScript Expressions-[Week5-1_Exercise](week5-1.md)
   * JavaScript Variables-[Week5-2_Exercise](week5-2.md)
+* 第七週
 * 第八週
   * 印出指定數量的 * 號-[Week8-1_Exercise](week8-1.md)
   * 印出 a..b 之間的所有整數-[Week8-2_Exercise](week8-2.md)
   * 印出 a..b 之間的質數-[Week8-3_Exercise](week8-3.md)
+* 第九週
 * 第十週
   * 請寫出一個具有『加、減、內積、負』的向量物件？ (Vector, add, sub, dot, neg)(week10.md)
+* 第十一週
+* 第十二週
+* 第十三週
+* 第十四週
+* 第十五週
