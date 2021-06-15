@@ -22,7 +22,7 @@
   * 印出 a..b 之間的所有整數-[Week8-2_Exercise](week8-2.md)
   * 印出 a..b 之間的質數-[Week8-3_Exercise](week8-3.md)
 * 第九週
-  * 簡單的網頁 + JS的嘗試應用[Week9_Exercise](Week9.md)
+  * 簡單的網頁 + JS的嘗試應用-[Week9_Exercise](Week9.md)
 * 第十週
   * 請寫出一個具有『加、減、內積、負』的向量物件？ (Vector, add, sub, dot, neg)(week10.md)
 * 第十一週
