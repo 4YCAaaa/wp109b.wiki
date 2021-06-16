@@ -17,6 +17,7 @@
   * JavaScript Expressions-[Week5-1_Exercise](week5-1.md)
   * JavaScript Variables-[Week5-2_Exercise](week5-2.md)
 * 第七週
+  * JavaScript Prompt & HTML Events_Clock & JavaScript Can Validate Input-[Week7_Exercise](Week7.md)
 * 第八週
   * 印出指定數量的 * 號-[Week8-1_Exercise](week8-1.md)
   * 印出 a..b 之間的所有整數-[Week8-2_Exercise](week8-2.md)
