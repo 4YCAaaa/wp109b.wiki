@@ -12,6 +12,7 @@
 * [關於 Grid Layout 的使用姿勢](https://blog.hinablue.me/css-grid-layout/)
 * [常見的開源協議](https://www.itread01.com/content/1549750717.html)
 * [Codepen](https://codepen.io/)
+* [一化網頁設計](https://www.webdesigns.com.tw/articles_for_webdesign.asp)
 ---
 # Works
 * [MyPage](https://4ycaaaa.github.io/wp109b/Something/HomePage.html)
