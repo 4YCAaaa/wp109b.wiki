@@ -121,4 +121,4 @@ window.onload = function () {
 [參考閱讀筆記: 秀发浓密的程序猿](https://blog.csdn.net/mingxu_W/article/details/108639180)
 
 ---
-附註:很厲害的貪食蛇[CDSN-Joker_Ye](https://blog.csdn.net/hj7jay/article/details/51011269)
+附註:很厲害的貪食蛇-[CDSN-Joker_Ye](https://blog.csdn.net/hj7jay/article/details/51011269)
