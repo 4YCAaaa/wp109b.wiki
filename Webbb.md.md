@@ -9,6 +9,8 @@
 * [DesignColor](https://material.io/design/color/applying-color-to-ui.html#sheets-and-surfaces)
 * [ColorTool](https://material.io/resources/color/#!/?view.left=0&view.right=0&primary.color=2196F3)
 * [CSS Grid Layout Module Level](https://www.w3.org/TR/2020/CRD-css-grid-1-20201218/)
+* [關於 Grid Layout 的使用姿勢](https://blog.hinablue.me/css-grid-layout/)
+* [常見的開源協議](https://www.itread01.com/content/1549750717.html)
 ---
 # Works
 * [MyPage](https://4ycaaaa.github.io/wp109b/Something/HomePage.html)
