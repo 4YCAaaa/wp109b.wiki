@@ -106,7 +106,7 @@ function Food() {
         }
 
 window.onload = function () {
-            food = new Food();//声明为全局的以便在该加载事件函数外部访问
+            food = new Food();
             food.showfood();
             startGame = new startGame();
             startGame.showstartGame()
