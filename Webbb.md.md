@@ -6,6 +6,8 @@
 * [Web getting Started](https://developer.mozilla.org/zh-TW/docs/Learn/Getting_started_with_the_web)
 * [Color](https://www.ifreesite.com/color/)
 * [Fontawesome_Icon](https://fontawesome.com/)
+* [DesignColor](https://material.io/design/color/applying-color-to-ui.html#sheets-and-surfaces)
+* [ColorTool](https://material.io/resources/color/#!/?view.left=0&view.right=0&primary.color=2196F3)
 ---
 # Works
 * [MyPage](https://4ycaaaa.github.io/wp109b/Something/HomePage.html)
