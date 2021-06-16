@@ -27,6 +27,7 @@
 * 第十週
   * 請寫出一個具有『加、減、內積、負』的向量物件？ (Vector, add, sub, dot, neg)(week10.md)
 * 第十一週
+  * JS_Exercise
 * 第十二週
 * 第十三週
 * 第十四週
