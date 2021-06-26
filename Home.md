@@ -27,9 +27,11 @@
 * 第十週
   * 請寫出一個具有『加、減、內積、負』的向量物件？ (Vector, add, sub, dot, neg)[Week10_Exercise](week10.md)
 * 第十一週
-  * JS_Exercise-[Week11_Exercise](https://github.com/4YCAaaa/wp109b/tree/main/JSExercise)
+  * JS_Exercise-[Week11_Exercise](https://github.com/4YCAaaa/wp109b/tree/main/JSExercise_1)
 * 第十二週
+  * JS_Exercise-[Week12_Exercise](https://github.com/4YCAaaa/wp109b/tree/main/JSExercise_2)
 * 第十三週
+  * JS_Exercise-[Week13_Exercise](https://github.com/4YCAaaa/wp109b/tree/main/JSExercise_3)
 * 第十四週
   * HTML & CSS的額外補充-[Week14_Exercise](Week14.md)
 * 第十五週
